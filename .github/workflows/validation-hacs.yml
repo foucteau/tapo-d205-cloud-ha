@@ -1,0 +1,26 @@
+name: Validation HACS et Hassfest
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hacs:
+    name: Validation HACS
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Vérifier l’intégration HACS
+        uses: hacs/action@main
+        with:
+          category: integration
+  hassfest:
+    name: Validation Home Assistant
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Vérifier le manifeste avec Hassfest
+        uses: home-assistant/actions/hassfest@master
