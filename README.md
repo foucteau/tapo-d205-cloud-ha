@@ -8,6 +8,8 @@ Intégration non officielle **pour la Tapo D205, version matérielle V1 uniqueme
 
 ## Installation HACS
 
+[Suivre la notice illustrée étape par étape](docs/installation-illustree.md)
+
 [Ouvrir ce dépôt dans HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=foucteau&repository=tapo-d205-cloud-ha&category=integration)
 
 1. Ouvrez **HACS** et cliquez sur le **menu ⋮ tout en haut à droite**, dans la barre « Home Assistant Community Store ». Ne prenez pas le menu ⋮ d’une ligne du catalogue.
