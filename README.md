@@ -10,7 +10,13 @@ Intégration non officielle **pour la Tapo D205, version matérielle V1 uniqueme
 
 [Ouvrir ce dépôt dans HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=foucteau&repository=tapo-d205-cloud-ha&category=integration)
 
-Dans **HACS → menu ⋮ → Dépôts personnalisés**, ajoutez `https://github.com/foucteau/tapo-d205-cloud-ha` avec la catégorie **Intégration**, puis téléchargez **Tapo D205 V1 Cloud**. Redémarrez Home Assistant.
+1. Ouvrez **HACS** et cliquez sur le **menu ⋮ tout en haut à droite**, dans la barre « Home Assistant Community Store ». Ne prenez pas le menu ⋮ d’une ligne du catalogue.
+2. Cliquez sur **Dépôts personnalisés**. Dans **Dépôt**, collez `https://github.com/foucteau/tapo-d205-cloud-ha`. Choisissez **Intégration**, puis cliquez sur **Ajouter**.
+3. Recherchez **Tapo D205 V1 Cloud**, ouvrez la fiche et téléchargez l’intégration. Redémarrez Home Assistant.
+
+![Vue anonymisée du haut de HACS : menu vertical à trois points à droite du titre](docs/images/01-menu-hacs.png)
+
+*Illustration anonymisée : seule la barre du haut est représentée.*
 
 Pour une installation manuelle : copiez le dossier `custom_components/tapo_d205_cloud` à l'identique sous `/config/custom_components/`, puis redémarrez Home Assistant.
 
