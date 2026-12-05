@@ -1,0 +1,13 @@
+{
+  "domain": "tapo_d205_cloud",
+  "name": "Tapo D205 V1 Cloud",
+  "codeowners": [
+    "@foucteau"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/foucteau/tapo-d205-cloud-ha#readme",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "version": "0.1.0",
+  "issue_tracker": "https://github.com/foucteau/tapo-d205-cloud-ha/issues"
+}

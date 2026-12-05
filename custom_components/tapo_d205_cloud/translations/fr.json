@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tapo D205 V1 Cloud",
+        "description": "Utilisez votre compte TP-Link existant. Seule la Tapo D205 en version matérielle V1 est prise en charge.",
+        "data": {"email": "Adresse e-mail du compte TP-Link", "password": "Mot de passe"}
+      },
+      "reauth_confirm": {
+        "title": "Reconnecter le compte Tapo",
+        "description": "Saisissez le mot de passe actuel de votre compte TP-Link.",
+        "data": {"password": "Mot de passe"}
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre Tapo ou de lire les notifications.",
+      "invalid_auth": "Tapo a refusé la connexion. Vérifiez les identifiants et les éventuelles demandes de vérification du compte.",
+      "no_d205_v1": "Aucune Tapo D205 en version matérielle V1 n’a été trouvée sur ce compte."
+    },
+    "abort": {
+      "already_configured": "Ce compte TP-Link est déjà configuré.",
+      "reauth_successful": "Le compte Tapo a été reconnecté."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Intervalle de lecture",
+        "description": "Un intervalle plus court augmente le nombre de requêtes vers le cloud Tapo.",
+        "data": {"poll_interval": "Intervalle (secondes, de 5 à 60)"}
+      }
+    }
+  },
+  "entity": {"event": {"doorbell": {"name": "Appui sur la sonnette", "state_attributes": {"event_type": {"state": {"ring": "Sonnette enfoncée"}}}}}}
+}

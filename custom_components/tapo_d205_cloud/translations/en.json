@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tapo D205 V1 Cloud",
+        "description": "Use your existing TP-Link account. Only Tapo D205 hardware V1 is supported.",
+        "data": {"email": "TP-Link account email", "password": "Password"}
+      },
+      "reauth_confirm": {
+        "title": "Reconnect the Tapo account",
+        "description": "Enter the current password for your TP-Link account.",
+        "data": {"password": "Password"}
+      }
+    },
+    "error": {
+      "cannot_connect": "Tapo could not be reached or its notifications could not be read.",
+      "invalid_auth": "Tapo refused the login. Check the credentials and any account verification requirements.",
+      "no_d205_v1": "No Tapo D205 hardware V1 was found on this account."
+    },
+    "abort": {
+      "already_configured": "This TP-Link account is already configured.",
+      "reauth_successful": "The Tapo account has been reconnected."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling interval",
+        "description": "Shorter intervals increase requests to the Tapo cloud.",
+        "data": {"poll_interval": "Interval (seconds, 5 to 60)"}
+      }
+    }
+  },
+  "entity": {"event": {"doorbell": {"name": "Doorbell press", "state_attributes": {"event_type": {"state": {"ring": "Doorbell pressed"}}}}}}
+}
