@@ -20,7 +20,7 @@ Intégration non officielle **pour la Tapo D205, version matérielle V1 uniqueme
 
 ![Vue anonymisée du haut de HACS : menu vertical à trois points à droite du titre](docs/images/01-menu-hacs.png)
 
-*Illustration anonymisée : seule la barre du haut est représentée.*
+*Capture originale : les éléments personnels sont masqués en blanc.*
 
 Pour une installation manuelle : copiez le dossier `custom_components/tapo_d205_cloud` à l'identique sous `/config/custom_components/`, puis redémarrez Home Assistant.
 
@@ -46,7 +46,7 @@ triggers:
     event_type: tapo_d205_cloud_ring
     # Facultatif en cas de plusieurs sonnettes :
     # event_data:
-    #   device_name: "sonetteTapo"
+    #   device_name: "Sonnette entrée"
 actions:
   - action: logbook.log
     data:

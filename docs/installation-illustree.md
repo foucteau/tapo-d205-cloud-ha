@@ -2,7 +2,7 @@
 
 [Retour au README](../README.md) · [Fonctionnement](fonctionnement.md) · [Premier test](validation.md)
 
-Les illustrations sont anonymisées ; elles ne montrent pas une configuration complète. L’identifiant de version dans la boîte de téléchargement peut être différent du vôtre.
+Les captures sont des écrans d’origine. Des rectangles blancs opaques masquent les détails personnels, les champs sensibles et les éléments propres à l’installation.
 
 ## 1. Ouvrir les dépôts personnalisés
 
@@ -38,9 +38,9 @@ Quand l’interface est revenue, ouvrez **Paramètres → Appareils et services 
 
 <img src="images/09-selection-integration.png" alt="Sélectionner Tapo D205 V1 Cloud dans les résultats" width="620">
 
-<img src="images/10-compte-tapo-exemple.png" alt="Formulaire Tapo avec une adresse fictive et un mot de passe masqué" width="620">
+<img src="images/10-compte-tapo-exemple.png" alt="Formulaire de connexion Tapo, champs sensibles masqués" width="620">
 
-Cliquez sur **Valider**, puis ouvrez la fiche de la sonnette. Son nom initial est celui que vous lui avez donné dans Tapo : l’intégration le lit dans l’inventaire du compte TP-Link, pas dans les notifications.
+Cliquez sur **Valider**, puis ouvrez la fiche de la sonnette. Son nom initial est celui que vous lui avez donné dans Tapo : l’intégration le lit dans l’inventaire du compte TP-Link, pas dans les notifications. Vous n’avez pas besoin de renommer votre sonnette pour que les appuis remontent.
 
 ## 5. Vérifier le premier appui
 

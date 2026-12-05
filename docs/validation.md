@@ -14,7 +14,7 @@
 
 - **Pas de D205 V1 détectée** : vérifiez que le compte saisi est celui qui possède la sonnette et que la version matérielle est bien V1.
 - **Connexion refusée** : vérifiez le mot de passe et les demandes de vérification du compte. Aucun contournement de vérification n’est prévu.
-- **Aucun appui** : vérifiez qu’il existe une nouvelle sonnerie dans **Notifications → sonetteTapo → Messages** dans Tapo. Puis vérifiez l’intervalle de lecture et les journaux de Home Assistant.
+- **Aucun appui** : vérifiez qu’il existe une nouvelle sonnerie dans **Notifications → votre sonnette → Messages** dans Tapo. Puis vérifiez l’intervalle de lecture et les journaux de Home Assistant.
 - **Appui en retard** : mesurez le délai sur plusieurs appuis. Réduire l’intervalle de lecture ne corrige pas un retard déjà présent dans le cloud.
 
 Pour un [rapport de problème](https://github.com/foucteau/tapo-d205-cloud-ha/issues/new), donnez la version de Home Assistant, le modèle et la version du micrologiciel, le type d’événement et un délai approximatif. Ne joignez ni e-mail, ni mot de passe, ni jeton, ni données brutes.

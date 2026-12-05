@@ -21,7 +21,7 @@ La première lecture amorce la liste des messages déjà vus, sans les rejouer. 
 - L’entité d’événement **Appui sur la sonnette** du périphérique Home Assistant ;
 - Le bus Home Assistant, événement `tapo_d205_cloud_ring`, avec `device_name` et `ring_time`.
 
-Dans un essai réel du 5 décembre 2026, le journal a fourni un `ringEvent`, puis un `missRingEvent` 60 secondes plus tard pour le même appui. Ce second événement ne doit jamais provoquer une nouvelle annonce. Cet écart n’est **pas** une mesure de la latence cloud. On ne peut pas garantir qu’une sonnerie ait été livrée si le service ne l’inscrit pas dans son journal.
+Lors d’un essai réel, le journal a fourni un `ringEvent`, puis un `missRingEvent` 60 secondes plus tard pour le même appui. Ce second événement ne doit jamais provoquer une nouvelle annonce. Cet écart n’est **pas** une mesure de la latence cloud. On ne peut pas garantir qu’une sonnerie ait été livrée si le service ne l’inscrit pas dans son journal.
 
 ## Confidentialité et limites
 
