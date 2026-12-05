@@ -2,7 +2,7 @@
 
 Intégration non officielle **pour la Tapo D205, version matérielle V1 uniquement**. Elle lit le Centre de notifications du compte TP-Link et transforme les nouveaux `ringEvent` en événements Home Assistant. Elle ne capte ni le flux vidéo ni le micro, et ne demande ni carillon, ni hub, ni téléphone allumé après la configuration.
 
-**État : version de test 0.1.0.** La lecture de messages `ringEvent` pour une D205 V1 a été vérifiée depuis Windows, sur un compte européen. L'intégration utilise ce même service européen. Les autres régions et versions matérielles ne sont pas validées. Le cloud Tapo et Internet doivent rester accessibles. TP-Link peut modifier cette interface sans préavis.
+**État : version de test 0.1.0.** La lecture de messages `ringEvent` a été vérifiée depuis Windows, puis **un appui réel a été reçu dans Home Assistant** avec une Tapo D205 V1 et un compte européen. L'intégration utilise ce même service européen. Les autres régions et versions matérielles ne sont pas validées. Le cloud Tapo et Internet doivent rester accessibles. TP-Link peut modifier cette interface sans préavis.
 
 [Fonctionnement détaillé](docs/fonctionnement.md) · [Test pas à pas](docs/validation.md) · [Signaler un problème](https://github.com/foucteau/tapo-d205-cloud-ha/issues/new)
 

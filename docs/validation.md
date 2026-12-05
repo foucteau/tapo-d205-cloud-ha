@@ -3,6 +3,7 @@
 [Retour au guide d’installation](../README.md) · [Fonctionnement](fonctionnement.md)
 
 1. Ajouter **Tapo D205 V1 Cloud** dans Home Assistant et vérifier qu’une D205 V1 est créée avec l’entité **Appui sur la sonnette**.
+   - Sur la fiche de l’appareil, **Inconnu** est normal avant le premier nouvel appui. Après réception, **Sonnette enfoncée** apparaît. Voir la [notice illustrée](installation-illustree.md#5-vérifier-le-premier-appui).
 2. Ouvrir **Outils de développement → Événements**, puis écouter `tapo_d205_cloud_ring`. Ne pas configurer d’annonce à ce stade.
 3. Noter l’heure de l’appui, appuyer une fois, puis noter quand l’événement arrive dans Home Assistant. `ring_time` est l’horodatage du cloud, et non l’heure de réception de Home Assistant.
 4. Laisser expirer l’appel. Le message « coup de sonnette manqué » ne doit pas produire de second événement.
